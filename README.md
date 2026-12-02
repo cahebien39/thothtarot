@@ -1,0 +1,2 @@
+# thothtarot
+THOTH TAROT MINI
